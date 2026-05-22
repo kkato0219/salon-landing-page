@@ -4,87 +4,195 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luna Beauty Salon</title>
+
+    <!-- Google Fonts: Cormorant Garamond for elegant headings, Lato for body -->
+     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- ========== HEADER ========== -->
     <header>
         <div class="container header-container">
-            <h1 class="logo">Luna Beauty Salon</h1>
+            <a href="#hero" class="logo">Luna <span>Beauty</span></a>
             <nav>
-                <a href="#hero">Home</a>
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
-                <a href="#contact">Contact</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#reservation" class="nav-btn">Book Now</a>
             </nav>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#about"        onclick="toggleMenu()">About</a>
+            <a href="#services"     onclick="toggleMenu()">Services</a>
+            <a href="#gallery"      onclick="toggleMenu()">Gallery</a>
+            <a href="#reviews"      onclick="toggleMenu()">Reviews</a>
+            <a href="#reservation"  onclick="toggleMenu()">Book Now</a>
         </div>
     </header>
 
+    <!-- ========== HERO ========== -->
     <section id="hero" class="hero">
-        <div class="container hero-content">
-            <p class="subtitle">Beauty, Care & Confidence</p>
-            <h2>Bring Out Your Natural Beauty</h2>
-            <p>
-                Professional hair styling and beauty care in a calm and elegant space.
-            </p>
-            <a href="#services" class="btn">View Services</a>
+        <div class="container hero-container">
+            <div class="hero-text">
+                <p class="hero-tag">✦ Beauty & Care</p>
+                <h1>Bring Out Your<br><em>Natural Beauty</em></h1>
+                <p class="hero-desc">
+                    Professional hair styling and beauty care in a calm,
+                    elegant space. We help every client feel confident and refreshed.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#reservation" class="btn">Book Appointment</a>
+                    <a href="#services" class="btn-outline">View Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80" 
+                    alt="Luna Beauty Salon"
+                >
+                <div class="hero-badge">
+                    <span class="badge-num">500+</span>
+                    <span class="badge-text">Happy Clients</span>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- ========== ABOUT ========== -->
     <section id="about" class="about">
-        <div class="container">
-            <h2>About Us</h2>
-            <p>
-                Luna Beauty Salon offers high-quality beauty services in a relaxing
-                environment. We focus on comfort, style, and personal care to help
-                every client feel confident and refreshed.
-            </p>
+        <div class="container about-container">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=600&q=80" 
+                    alt="About Luna Beauty Salon"
+                >
+            </div>
+            <div class="about-content">
+                <p class="section-label">About Us</p>
+                <h2>A Space Where You Come First</h2>
+                <p>
+                    Luna Beauty Salon offers high-quality beauty services in a relaxing
+                    environment. We focus on comfort, style, and personal care to help
+                    every client feel their best.
+                </p>
+                <p>
+                    Our experienced stylists take time to listen to your needs and
+                    create a look that suits you perfectly. From your first visit,
+                    you will feel at home.
+                </p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <strong>8+</strong>
+                        <span>Years Open</span>
+                    </div>
+                    <div class="stat">
+                        <strong>500+</strong>
+                        <span>Happy Clients</span>
+                    </div>
+                    <div class="stat">
+                        <strong>5★</strong>
+                        <span>Avg Rating</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- ========== SERVICES ========== -->
     <section id="services" class="services">
         <div class="container">
-            <h2>Our Services</h2>
-            <div class="card-grid">
-                <div class="card">
+            <p class="section-label">Services</p>
+            <h2>Our Menu</h2>
+            <p class="section-desc">All treatments use premium products for beautiful results.</p>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
                     <h3>Hair Cut</h3>
-                    <p>Professional styling for a fresh and modern look.</p>
+                    <p>Professional styling for a fresh, modern look tailored to your face shape.</p>
+                    <div class="service-price">¥4,500〜</div>
                 </div>
-                <div class="card">
+
+                <div class="service-card featured">
+                    <div class="popular-tag">Popular</div>
+                    <div class="service-icon">🎨</div>
                     <h3>Hair Color</h3>
-                    <p>Elegant color treatments tailored to your style.</p>
+                    <p>Elegant color treatments from subtle highlights to full color transformations.</p>
+                    <div class="service-price">¥8,000〜</div>
                 </div>
-                <div class="card">
+
+                <div class="service-card">
+                    <div class="service-icon">💆</div>
+                    <h3>Head Spa</h3>
+                    <p>Relaxing scalp treatment to relieve stress and promote healthy hair growth.</p>
+                    <div class="service-price">¥5,500〜</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
                     <h3>Hair Care</h3>
-                    <p>Moisturizing and repair treatments for healthy hair.</p>
+                    <p>Moisturizing and repair treatments to restore shine and softness.</p>
+                    <div class="service-price">¥3,500〜</div>
                 </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💅</div>
+                    <h3>Nail Care</h3>
+                    <p>Professional nail treatments including manicure, gel nails, and nail art.</p>
+                    <div class="service-price">¥6,000〜</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌸</div>
+                    <h3>Set Plan</h3>
+                    <p>Cut + Color + Care treatment combined at a special discounted price.</p>
+                    <div class="service-price">¥14,000〜</div>
+                </div>
+
             </div>
         </div>
     </section>
 
+    <!-- ========== WHY CHOOSE US ========== -->
     <section class="features">
         <div class="container">
-            <h2>Why Choose Us</h2>
-            <div class="card-grid">
-                <div class="card">
-                    <h3>Skilled Staff</h3>
-                    <p>Experienced stylist who care about every detail.</p>
+            <p class="section-label">Why Luna</p>
+            <h2>The Luna Experience</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">👩‍🎨</div>
+                    <h3>Skilled Stylists</h3>
+                    <p>Experienced stylists who care about every detail of your look.</p>
                 </div>
-                <div class="card">
+                <div class="feature-item">
+                    <div class="feature-icon">🕯️</div>
                     <h3>Relaxing Space</h3>
-                    <p>A clean and calm salon designed for comfort.</p>
+                    <p>A calm, clean salon designed for your comfort and relaxation.</p>
                 </div>
-                <div class="card">
-                    <h3>Personal Service</h3>
-                    <p>We listen carefully and provide services that fit you.</p>
+                <div class="feature-item">
+                    <div class="feature-icon">💝</div>
+                    <h3>Personal Care</h3>
+                    <p>We listen carefully and provide services that fit you perfectly.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Premium Products</h3>
+                    <p>Only high-quality, gentle products that are kind to your hair and skin.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="gallery">
+    <!-- ========== GALLERY ========== -->
+    <section id="gallery" class="gallery">
         <div class="container">
-            <h2>Gallery</h2>
+            <p class="section-label">Gallery</p>
+            <h2>Our Space & Work</h2>
             <div class="gallery-grid">
                 <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Salon 1" />
                 <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e" alt="Salon 2" />
@@ -94,26 +202,215 @@
         </div>
     </section>
 
+    <!-- ========== REVIEWS ========== -->
+     <section id="reviews" class="reviews">
+        <div class="container">
+            <p class="section-label">Reviews</p>
+            <h2>What Our Clients Say</h2>
+            <div class="reviews-grid">
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The atmosphere is so calm and beautiful. My stylist listened carefully and gave me exactly the look I wanted. Will definitely come back!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">山</div>
+                        <div>
+                            <strong>山田 さくら</strong>
+                            <span>Regular client · 2 years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Best hair color I've ever had. The treatment made my hair so soft and shiny. The head spa was incredibly relaxing too!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">中</div>
+                        <div>
+                            <strong>中村 あおい</strong>
+                            <span>Regular client · 1 year</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Such a welcoming and professional salon. I always leave feeling refreshed and confident. Highly recommend the set plan!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">佐</div>
+                        <div>
+                            <strong>佐々木 ゆき</strong>
+                            <span>Regular client · 3 years</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+     </section>
+
+    <!-- ========== ACCESS ========== -->
     <section class="access">
-        <div class="container">
-            <h2>Access</h2>
-            <p>2-4-6 Sample Street, Tokyo</p>
-            <p>Open: 10:00 AM - 7:00 PM</p>
-            <p>Close: Monday</p>
+        <div class="container access-grid">
+            <div class="access-info">
+                <p class="section-label">Access</p>
+                <h2>Visit Us</h2>
+                <div class="access-list">
+                    <div class="access-item">
+                        <span>📍</span>
+                        <div>
+                            <strong>Address</strong>
+                            <p>東京都港区南青山3-5-6 ルナビル1F</p>
+                        </div>
+                    </div>
+                    <div class="access-item">
+                        <span>🕐</span>
+                        <div>
+                            <strong>Hours</strong>
+                            <p>Tue–Sun: 10:00 – 19:00<br>Closed Monday</p>
+                        </div>
+                    </div>
+                    <div class="access-item">
+                        <span>📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>03-9876-5432</p>
+                        </div>
+                    </div>
+                    <div class="access-item">
+                        <span>🚃</span>
+                        <div>
+                            <strong>Station</strong>
+                            <p>表参道駅 徒歩5分</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="map-placeholder">
+                <p>📍 Luna Beauty Salon</p>
+                <p>港区南青山3-5-6</p>
+            </div>
         </div>
     </section>
 
-    <section id="contact" class="contact">
+    <!-- ========== RESERVATION FORM ========== -->
+     <section id="reservation" class="reservation">
         <div class="container">
-            <h2>Contact</h2>
-            <p>Email: hello@lunabeauty.com</p>
-            <p>Phone: 03-9876-5432</p>
-        </div>
-    </section>
+            <p class="section-label">Booking</p>
+            <h2>Book Your Appointment</h2>
+            <p class="section-desc">Fill in the form below and we will confirm your booking by phone or email.</p>
 
-    <footer>
-         <p>© 2026 Luna Beauty Salon. All rights reserved.</p>
-    </footer>
+            <form class="reservation-form" onsubmit="handleSubmit(event)">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>                 
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option>Hair Cut ¥4,500〜</option>
+                            <option>Hair Color ¥8,000〜</option>
+                            <option>Head Spa ¥5,500〜</option>
+                            <option>Hair Care ¥3,500〜</option>
+                            <option>Nail Care ¥6,000〜</option>
+                            <option>Set Plan ¥14,000〜</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time *</label>
+                        <select id="time" name="time" required>
+                        <option value="Select time">Select time</option>
+                            <option>10:00</option>
+                            <option>11:00</option>
+                            <option>12:00</option>
+                            <option>13:00</option>
+                            <option>14:00</option>
+                            <option>15:00</option>
+                            <option>16:00</option>
+                            <option>17:00</option>
+                            <option>18:00</option>    
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message (optional)</label>
+                    <textarea id="message" name="message" rows="3"
+                        placeholder="Any requests or questions..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">Book Appointment →</button>
+
+            </form>
+
+            <div id="success-msg" class="success-msg" style="display:none;">
+                🌸 Thank you! Your appointment request has been received.
+                We will contact you within 24 hours to confirm.
+            </div>
+
+        </div>
+     </section>
+
+    <!-- ========== FOOTER ========== -->
+     <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <p class="footer-logo">Luna <span>Beauty</span></p>
+                <p>Professional beauty care in a calm, elegant space.</p>
+                <p class="footer-address">東京都港区南青山3-5-6 ルナビル1F</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#reservation">Book Now</a>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <a href="tel:0398765432">03-9876-5432</a>
+                <a href="mailto:hello@lunabeauty.com">hello@lunabeauty.com</a>
+                <p style="font-size:0.8rem;margin-top:8px;">Tue–Sun: 10:00–19:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Luna Beauty Salon. All rights reserved.</p>
+        </div>
+     </footer>
+
+     <script>
+        function toggleMenu() {
+            document.getElementById('mobileNav').classList.toggle('open');
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+            document.querySelector('.reservation-form').style.display = 'none';
+            document.getElementById('success-msg').style.display = 'block';
+        }
+     </script>
     
 </body>
 </html>

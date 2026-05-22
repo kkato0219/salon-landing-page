@@ -1,32 +1,57 @@
-# Salon Landing Page
+# Luna Beauty Salon — Landing Page
 
-A simple and responsive salon landing page built using HTML and CSS.
+An elegant beauty salon landing page with a 
+beige and rose gold design.
+Built with HTML and CSS.
 
-## 🔗 Live Demo
+## Live Demo
 https://kkato0219.github.io/salon-landing-page/
 
-## 💻 GitHub
-https://github.com/kkato0219/salon-landing-page
+## Screenshots
 
-## 📌 Features
-- Responsive design (mobile friendly)
-- Clean and modern layout
-- Hero section with call-to-action
-- Service sections
-- Image gallery
-- Smooth scrolling navigation
+### Hero
+![Hero](assets/screenshot-hero.png)
 
-## 🛠 Tech Stack
-- HTML
-- CSS
+### Services
+![Services](assets/screenshot-services.png)
 
-## 🎯 Purpose
-This project was created to practice building real-world landing pages and improve layout and styling skills.
+### Gallery
+![Gallery](assets/screenshot-gallery.png)
 
-## 📷 Screenshots
-![(hero section)](assets/hero.png)
-![service section](assets/services.png)
-![gallery section](assets/gallery.png)
+### Reviews
+![Reviews](assets/screenshot-reviews.png)
 
-## 👨‍💻 Author
-Kenichi Kato
+
+### Booking Form
+![Booking](assets/screenshot-booking.png)
+
+## Features
+- Sticky dark header with mobile menu
+- Full-screen hero with overlay
+- About section with stats
+- 6 service cards with prices
+- Why Choose Us section
+- Photo gallery (4 images)
+- Customer reviews (3 Japanese clients)
+- Access and location info
+- Booking form with success message
+- Elegant footer with 3 columns
+- Fully responsive design
+
+## Technologies Used
+- HTML5
+- CSS3
+- Google Fonts (Cormorant Garamond, Lato)
+- Flexbox
+- CSS Grid
+- JavaScript (form + mobile menu)
+
+## What I Learned
+- Elegant feminine design with
+  beige and rose gold palette
+- Cormorant Garamond serif font
+  for luxury feel
+- Service cards with pricing
+- Booking form with
+  dropdown selects
+- Mobile hamburger menu
